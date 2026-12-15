@@ -15,5 +15,5 @@ pkgs.buildGoModule rec {
 
   inherit src;
 
-  vendorHash = "sha256-LAqbcAONX6o80GdlpETInUQiDLA/7gbKtSmOCqG5RWY=";
+  vendorHash = "sha256-aYf01qrDL/dO/Uu9HCJob8+h0o1qX4Dk6Q+/3pLU57s=";
 }
